@@ -53,7 +53,7 @@ export function ActiveMedications() {
     if (loading) return <div className="text-sm text-muted-foreground animate-pulse">Loading active medications...</div>;
 
     return (
-        <Card className="h-full">
+        <Card className="w-full">
             <CardHeader>
                 <CardTitle className="flex items-center space-x-2">
                     <Pill className="h-5 w-5 text-primary" />

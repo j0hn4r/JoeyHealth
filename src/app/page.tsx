@@ -7,7 +7,7 @@ export default function Home() {
     <div className="space-y-6">
       <div className="flex justify-between items-center">
         <h1 className="text-3xl font-bold tracking-tight">JoeyHealth Dashboard</h1>
-        <div className="text-sm text-muted-foreground">
+        <div className="text-sm text-muted-foreground" suppressHydrationWarning>
           {new Date().toLocaleDateString(undefined, { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}
         </div>
       </div>
